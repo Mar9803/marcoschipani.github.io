@@ -8,5 +8,21 @@ export const malagaAiSeries = {
       part: 1,
       title: "Why Rules and Demos Break When Reality Changes",
     },
+    {
+      part: 2,
+      title: "Where a Detection System Loses Its Balance",
+    },
+    {
+      part: 3,
+      title: "Accuracy Can Be 99 Percent and Still Be Useless",
+    },
+    {
+      part: 4,
+      title: "Placeholder",
+    },
+    {
+      part: 5,
+      title: "A Malware Verdict Is Another Alert",
+    },
   ],
 } as const;

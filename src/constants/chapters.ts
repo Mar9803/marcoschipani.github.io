@@ -74,9 +74,9 @@ export const CHAPTERS = [
   {
     id: "malaga-ai",
     kicker: "Community",
-    title: "Málaga-AI",
+    title: "Málaga-AI posts",
     description:
-      "The column for the Málaga AI blog. One idea, one concrete case.",
+      "Cyber posts: from detection engineering, to end-to-end systems, to GSEC Málaga.",
     card: "Rules, noise, and what breaks when the context moves.",
     groups: [{ title: "", series: "malaga-ai" }],
   },
