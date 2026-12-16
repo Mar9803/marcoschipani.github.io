@@ -9,8 +9,11 @@ import { CHAPTERS, postsInGroup } from "@/constants/chapters";
 import postFilter from "@/utils/postFilter";
 import { getPath } from "@/utils/getPath";
 
-export function getStaticPaths() {
-  return CHAPTERS.map(chapter => ({
+export async function getStaticPaths() {
+  const posts = await getCollection("blog", postFilter);
+  return CHAPTERS.filter(chapter =>
+    chapter.groups.some(group => postsInGroup(posts, group).length > 0),
+  ).map(chapter => ({
     params: { chapter: chapter.id },
     props: { chapter },
   }));
@@ -60,6 +63,11 @@ const homeUrl = base ? `${base}/` : "/";
             {group.posts.map(post => (
               <li>
                 <a href={hrefFor(post.id, post.filePath)} class="glass-card">
+                  {post.data.draft && (
+                    <span class="text-xs font-medium tracking-wide text-accent uppercase">
+                      Draft
+                    </span>
+                  )}
                   <span class="text-base font-medium leading-snug">
                     {post.data.title}
                   </span>

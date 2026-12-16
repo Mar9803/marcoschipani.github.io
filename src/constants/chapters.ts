@@ -71,6 +71,15 @@ export const CHAPTERS = [
       },
     ],
   },
+  {
+    id: "malaga-ai",
+    kicker: "Community",
+    title: "Málaga-AI",
+    description:
+      "The column for the Málaga AI blog. One idea, one concrete case.",
+    card: "Rules, noise, and what breaks when the context moves.",
+    groups: [{ title: "", series: "malaga-ai" }],
+  },
 ] as const satisfies readonly Chapter[];
 
 export type ChapterId = (typeof CHAPTERS)[number]["id"];

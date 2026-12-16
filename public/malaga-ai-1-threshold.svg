@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 430" role="img" aria-label="Three panels. The threshold stays at five failed sign-ins. The points move.">
+<rect width="100%" height="100%" fill="#fafaf9"/>
+<style>text{font-family:Georgia, "Times New Roman", serif}</style>
+<text x="192" y="28" text-anchor="middle" font-size="15" fill="#292524">The attack is loud</text>
+<line x1="68" y1="52" x2="68" y2="300" stroke="#d6d3d1" stroke-width="1"/>
+<line x1="68" y1="300" x2="352" y2="300" stroke="#d6d3d1" stroke-width="1"/>
+<line x1="68" y1="211.4" x2="352" y2="211.4" stroke="#006cac" stroke-width="1.6"/>
+<text x="60" y="215.4" text-anchor="end" font-size="12" fill="#006cac">5</text>
+<text x="60" y="56" text-anchor="end" font-size="11" fill="#a8a29e">14</text>
+<text x="60" y="304" text-anchor="end" font-size="11" fill="#a8a29e">0</text>
+<circle cx="82.0" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="101.2" cy="300.0" r="4.5" fill="#a8a29e"/>
+<circle cx="120.4" cy="264.6" r="4.5" fill="#a8a29e"/>
+<circle cx="139.6" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="158.8" cy="300.0" r="4.5" fill="#a8a29e"/>
+<circle cx="178.0" cy="87.4" r="5.5" fill="#9f1239"/>
+<circle cx="197.2" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="216.4" cy="300.0" r="4.5" fill="#a8a29e"/>
+<circle cx="235.6" cy="264.6" r="4.5" fill="#a8a29e"/>
+<circle cx="254.8" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="274.0" cy="300.0" r="4.5" fill="#a8a29e"/>
+<circle cx="293.2" cy="246.9" r="4.5" fill="#a8a29e"/>
+<circle cx="312.4" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="331.6" cy="264.6" r="4.5" fill="#a8a29e"/>
+<text x="210" y="332" text-anchor="middle" font-size="12" fill="#78716c">accounts</text>
+<text x="544" y="28" text-anchor="middle" font-size="15" fill="#292524">The office moves</text>
+<line x1="420" y1="52" x2="420" y2="300" stroke="#d6d3d1" stroke-width="1"/>
+<line x1="420" y1="300" x2="704" y2="300" stroke="#d6d3d1" stroke-width="1"/>
+<line x1="420" y1="211.4" x2="704" y2="211.4" stroke="#006cac" stroke-width="1.6"/>
+<text x="412" y="215.4" text-anchor="end" font-size="12" fill="#006cac">5</text>
+<text x="412" y="56" text-anchor="end" font-size="11" fill="#a8a29e">14</text>
+<text x="412" y="304" text-anchor="end" font-size="11" fill="#a8a29e">0</text>
+<circle cx="434.0" cy="176.0" r="4.5" fill="#a8a29e"/>
+<circle cx="453.2" cy="193.7" r="4.5" fill="#a8a29e"/>
+<circle cx="472.4" cy="158.3" r="4.5" fill="#a8a29e"/>
+<circle cx="491.6" cy="193.7" r="4.5" fill="#a8a29e"/>
+<circle cx="510.8" cy="176.0" r="4.5" fill="#a8a29e"/>
+<circle cx="530.0" cy="105.1" r="5.5" fill="#9f1239"/>
+<circle cx="549.2" cy="158.3" r="4.5" fill="#a8a29e"/>
+<circle cx="568.4" cy="193.7" r="4.5" fill="#a8a29e"/>
+<circle cx="587.6" cy="176.0" r="4.5" fill="#a8a29e"/>
+<circle cx="606.8" cy="140.6" r="4.5" fill="#a8a29e"/>
+<circle cx="626.0" cy="193.7" r="4.5" fill="#a8a29e"/>
+<circle cx="645.2" cy="176.0" r="4.5" fill="#a8a29e"/>
+<circle cx="664.4" cy="158.3" r="4.5" fill="#a8a29e"/>
+<circle cx="683.6" cy="193.7" r="4.5" fill="#a8a29e"/>
+<text x="562" y="332" text-anchor="middle" font-size="12" fill="#78716c">accounts</text>
+<text x="896" y="28" text-anchor="middle" font-size="15" fill="#292524">Four, then the next account</text>
+<line x1="772" y1="52" x2="772" y2="300" stroke="#d6d3d1" stroke-width="1"/>
+<line x1="772" y1="300" x2="1056" y2="300" stroke="#d6d3d1" stroke-width="1"/>
+<line x1="772" y1="211.4" x2="1056" y2="211.4" stroke="#006cac" stroke-width="1.6"/>
+<text x="764" y="215.4" text-anchor="end" font-size="12" fill="#006cac">5</text>
+<text x="764" y="56" text-anchor="end" font-size="11" fill="#a8a29e">14</text>
+<text x="764" y="304" text-anchor="end" font-size="11" fill="#a8a29e">0</text>
+<circle cx="786.0" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="805.2" cy="300.0" r="4.5" fill="#a8a29e"/>
+<circle cx="824.4" cy="264.6" r="4.5" fill="#a8a29e"/>
+<circle cx="843.6" cy="300.0" r="4.5" fill="#a8a29e"/>
+<circle cx="862.8" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="882.0" cy="300.0" r="4.5" fill="#a8a29e"/>
+<circle cx="901.2" cy="264.6" r="4.5" fill="#a8a29e"/>
+<circle cx="920.4" cy="282.3" r="4.5" fill="#a8a29e"/>
+<circle cx="939.6" cy="229.1" r="5.5" fill="#9f1239"/>
+<circle cx="958.8" cy="229.1" r="5.5" fill="#9f1239"/>
+<circle cx="978.0" cy="229.1" r="5.5" fill="#9f1239"/>
+<circle cx="997.2" cy="229.1" r="5.5" fill="#9f1239"/>
+<circle cx="1016.4" cy="229.1" r="5.5" fill="#9f1239"/>
+<circle cx="1035.6" cy="229.1" r="5.5" fill="#9f1239"/>
+<text x="914" y="332" text-anchor="middle" font-size="12" fill="#78716c">accounts</text>
+<text x="540" y="378" text-anchor="middle" font-size="13" fill="#44403c">Gray, benign. Red, attack. Blue line, five failures in five minutes.</text>
+<text x="28" y="168" font-size="12" fill="#a8a29e" transform="rotate(-90 28 168)">failures</text>
+</svg>

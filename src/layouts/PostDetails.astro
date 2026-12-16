@@ -38,6 +38,7 @@ const {
   series,
   seriesPart,
   interactiveMap,
+  draft,
 } = post.data;
 
 const hideEditPost = true;
@@ -100,6 +101,13 @@ const nextPost =
     class:list={["app-layout pb-12", { "mt-8": !SITE.showBackButton }]}
     data-pagefind-body
   >
+    {
+      draft && (
+        <p class="mb-3 text-sm font-medium tracking-wide text-accent uppercase">
+          Draft. On this machine only.
+        </p>
+      )
+    }
     <h1
       transition:name={slugifyStr(title.replaceAll(".", "-"))}
       class="inline-block text-2xl font-bold text-accent sm:text-3xl"

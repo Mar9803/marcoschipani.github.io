@@ -4,7 +4,9 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import AmbientField from "@/components/AmbientField.astro";
 import GlassCard from "@/components/GlassCard.astro";
-import { CHAPTERS } from "@/constants/chapters";
+import { getCollection } from "astro:content";
+import { CHAPTERS, postsInGroup } from "@/constants/chapters";
+import postFilter from "@/utils/postFilter";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const homeUrl = base ? `${base}/` : "/";
@@ -15,10 +17,16 @@ const motifs = {
   "case-studies": "cluster",
   finanza: "arc",
   software: "nodes",
+  "malaga-ai": "cluster",
 } as const;
 
+const posts = await getCollection("blog", postFilter);
+const chapters = CHAPTERS.filter(chapter =>
+  chapter.groups.some(group => postsInGroup(posts, group).length > 0),
+);
+
 const cards = [
-  ...CHAPTERS.map(chapter => ({
+  ...chapters.map(chapter => ({
     href: href(`/${chapter.id}/`),
     kicker: chapter.kicker,
     title: chapter.title,
