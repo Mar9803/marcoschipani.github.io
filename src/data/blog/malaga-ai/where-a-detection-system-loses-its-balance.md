@@ -1,10 +1,10 @@
 ---
 author: Marco Schipani
-pubDatetime: 2026-12-30T09:00:00Z
+pubDatetime: 2026-12-16T22:30:00Z
 title: "Where a Detection System Loses Its Balance"
 description: "A rule that fires is not yet a defense. Uber's 2017 fraud engine shows three places the balance breaks: the rule ages, the queue fills, and a playbook multiplies the fire."
 featured: false
-draft: true
+draft: false
 series: malaga-ai
 seriesPart: 2
 tags:

@@ -1,10 +1,10 @@
 ---
 author: Marco Schipani
-pubDatetime: 2027-01-13T09:00:00Z
+pubDatetime: 2026-12-16T22:30:00Z
 title: "Accuracy Can Be 99 Percent and Still Be Useless"
 description: "A silent system can score 99 percent and miss the only fraud. SentinelGraph is the lab where a rule stands in front of that number, and a model comes after."
 featured: false
-draft: true
+draft: false
 series: malaga-ai
 seriesPart: 3
 tags:

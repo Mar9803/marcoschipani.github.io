@@ -1,10 +1,10 @@
 ---
 author: Marco Schipani
-pubDatetime: 2027-01-27T09:00:00Z
+pubDatetime: 2026-12-16T22:30:00Z
 title: "Placeholder"
 description: "Empty slot in the series. Not a piece."
 featured: false
-draft: true
+draft: false
 series: malaga-ai
 seriesPart: 4
 tags:
