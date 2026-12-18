@@ -102,7 +102,69 @@ try {
 </Layout>
 
 <script src="https://unpkg.com/htmx.org@2.0.4" is:inline></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/ldrs/dist/auto/grid.js" is:inline></script>
 <script is:inline>
+  function armSentinelMotion() {
+    if (window.__sentinelMotion) return;
+    window.__sentinelMotion = true;
+    var timer = null;
+    var hold = null;
+    var active = null;
+    var started = 0;
+
+    function rootFrom(evt) {
+      var elt = evt.detail && evt.detail.elt;
+      if (!elt || !elt.getAttribute) return null;
+      var sel = elt.getAttribute("hx-indicator");
+      if (!sel) return null;
+      var root = document.querySelector(sel);
+      if (!root || !root.classList.contains("sentinel-motion")) return null;
+      return root;
+    }
+
+    function paint(root, pct) {
+      var n = Math.max(0, Math.min(100, Math.round(pct)));
+      var label = root.querySelector("[data-motion-pct]");
+      var fill = root.querySelector("[data-motion-fill]");
+      if (label) label.textContent = n + "%";
+      if (fill) fill.style.width = n + "%";
+      root.setAttribute("aria-valuenow", String(n));
+    }
+
+    document.body.addEventListener("htmx:beforeRequest", function (evt) {
+      var root = rootFrom(evt);
+      if (!root) return;
+      clearInterval(timer);
+      clearTimeout(hold);
+      active = root;
+      root.classList.add("is-hold");
+      started = performance.now();
+      paint(root, 6);
+      timer = setInterval(function () {
+        var t = (performance.now() - started) / 1000;
+        paint(root, 6 + 86 * (1 - Math.exp(-t / 1.6)));
+      }, 80);
+    });
+
+    document.body.addEventListener("htmx:afterRequest", function (evt) {
+      var root = rootFrom(evt) || active;
+      if (!root) return;
+      var ok = !!(evt.detail && evt.detail.successful);
+      function finish() {
+        clearInterval(timer);
+        if (ok) paint(root, 100);
+        setTimeout(function () {
+          root.classList.remove("is-hold");
+          if (!ok) paint(root, 0);
+          active = null;
+        }, ok ? 600 : 0);
+      }
+      var elapsed = performance.now() - started;
+      if (elapsed < 900) hold = setTimeout(finish, 900 - elapsed);
+      else finish();
+    });
+  }
+
   function setupSentinelDashboard() {
     const root = document.getElementById("sentinel-simulator-container");
     if (root && window.htmx) {
@@ -117,6 +179,7 @@ try {
     document.body.addEventListener("htmx:configRequest", function (evt) {
       evt.detail.headers["X-Sentinel-Session"] = sid;
     });
+    armSentinelMotion();
   }
 
   document.addEventListener("DOMContentLoaded", setupSentinelDashboard);
