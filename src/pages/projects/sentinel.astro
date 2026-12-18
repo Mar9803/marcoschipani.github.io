@@ -48,11 +48,10 @@ try {
       class="max-w-2xl space-y-6 border-b border-border/50 pb-8"
     >
       <p class="text-base leading-relaxed text-foreground/70 md:text-lg">
-        This interactive simulator stress-tests an
-        <strong class="font-semibold text-foreground"> MLOps pipeline</strong>
-        designed to intercept fraudulent transactions at scale. SentinelGraph deploys a
-        <strong class="font-semibold text-foreground"> hybrid architecture</strong>
-        that evaluates transactions through three concurrent paradigms in real time:
+        The lab opens on three attacks. One click sends a transaction.
+        The wall that decides lights up, and the other two stay dark.
+        Under that, a slow stream reads rows from the 2013 card-payment file
+        and counts accuracy on those labels. The same three walls:
       </p>
       <ol class="list-decimal space-y-3 ps-5 text-base leading-relaxed text-foreground/70 md:text-lg">
         <li>
@@ -110,6 +109,14 @@ try {
       window.htmx.config.selfRequestsOnly = false;
       window.htmx.process(root);
     }
+    let sid = sessionStorage.getItem("sentinel_lab");
+    if (!sid) {
+      sid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
+      sessionStorage.setItem("sentinel_lab", sid);
+    }
+    document.body.addEventListener("htmx:configRequest", function (evt) {
+      evt.detail.headers["X-Sentinel-Session"] = sid;
+    });
   }
 
   document.addEventListener("DOMContentLoaded", setupSentinelDashboard);
