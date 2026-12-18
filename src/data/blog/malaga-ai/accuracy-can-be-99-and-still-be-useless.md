@@ -18,7 +18,7 @@ Call every transaction legitimate. If one payment in a hundred is fraud, you are
 
 <figure style="margin: 2rem auto; text-align: center;">
   <img
-    src="/marcoschipani.github.io/malaga-ai-3-accuracy.svg"
+    src="/marcoschipani.github.io/malaga-ai-3-accuracy.jpg"
     alt="A grid of one hundred bank transactions. Ninety-nine are gray. One is red. The caption says accuracy is 99 percent."
     style="width: 100%; max-width: 520px; height: auto; border-radius: 6px; display: block; margin: 0 auto 0.75rem auto;"
   />

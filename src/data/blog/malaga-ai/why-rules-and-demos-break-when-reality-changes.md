@@ -32,7 +32,7 @@ The bet has three parts. A failure still means what it meant when the number was
 
 <figure style="margin: 2rem auto; text-align: center;">
   <img
-    src="/marcoschipani.github.io/malaga-ai-1-threshold.svg"
+    src="/marcoschipani.github.io/malaga-ai-1-threshold.jpg"
     alt="Three panels with the same threshold at five failed sign-ins. First, one attack crosses the line. Second, many benign accounts cross it. Third, the attack stays at four, under the line."
     style="width: 100%; max-width: 980px; height: auto; border-radius: 6px; display: block; margin: 0 auto 0.75rem auto;"
   />

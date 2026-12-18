@@ -14,6 +14,17 @@ tags:
 
 At school, an expression is a string of operations. Two x plus one. You simplify it, you move a term, and it can feel like a game with no object. Later the same expression becomes a function. It acquires a domain, a graph, a life. The algebra was never useless. It was waiting for a system to live inside.
 
+<figure style="margin: 2rem auto; text-align: center;">
+  <img
+    src="/marcoschipani.github.io/malaga-ai-2-expression.jpg"
+    alt="A person stands before a colored surface on a grid. Puzzle pieces around it name a domain, a gradient, and the places the surface can break."
+    style="width: 100%; max-width: 980px; height: auto; border-radius: 6px; display: block; margin: 0 auto 0.75rem auto;"
+  />
+  <figcaption style="font-style: italic; font-size: 0.9rem; opacity: 0.7; max-width: 980px; margin: 0 auto;">
+    <strong>Figure 1.</strong> The string has a surface now. A domain is one of the pieces. The others only exist once the expression lives in a system.
+  </figcaption>
+</figure>
+
 The five-failure line from the last piece is that expression. A threshold, a precision, a count of alerts: none of them is an object you can leave on a shelf. They live inside a system. Live in both senses. Living, because it deteriorates and someone has to maintain it. Live, because the decision is made while the traffic is still arriving.
 
 Design is what separates the two endings. These systems are data-centric. The data moves, the base rate moves, the attacker moves. A design that expects the movement can stay precise for a long time. A pile of rules, models, and playbooks with no design for the movement is only a pile of software. Done well, the same pile is a living system. Done carelessly, it only looks like one.
@@ -22,16 +33,16 @@ Design is what separates the two endings. These systems are data-centric. The da
 
 A rule that fires is not yet a defense. Someone still has to decide what the fire is worth, and how fast.
 
-In 2017 Uber wrote down the fraud system that made that decision. It is called Mastermind, and it is a rules engine. Models sit inside it. They do not sign the action. I wrote about the cascade elsewhere. This piece is the part that comes after the rule is in: three places where the balance breaks, in operations. [1]
+In 2017 Uber wrote down the fraud system that made that decision. It is called [Mastermind](https://www.uber.com/us/en/blog/mastermind/), and it is a rules engine. Models sit inside it. They do not sign the action. I wrote about the cascade elsewhere. This piece is the part that comes after the rule is in: three places where the balance breaks, in operations. [1]
 
 <figure style="margin: 2rem auto; text-align: center;">
   <img
-    src="/marcoschipani.github.io/malaga-ai-2-balance.svg"
+    src="/marcoschipani.github.io/malaga-ai-2-balance.jpg"
     alt="Three panels. Evaluate only logs the fire. A queue makes the real alert wait. A playbook closes alerts, including a real one, without a second look."
     style="width: 100%; max-width: 980px; height: auto; border-radius: 6px; display: block; margin: 0 auto 0.75rem auto;"
   />
   <figcaption style="font-style: italic; font-size: 0.9rem; opacity: 0.7; max-width: 980px; margin: 0 auto;">
-    <strong>Figure 1.</strong> The same fire, three prices. In Evaluate nothing is blocked. In the queue the real alert waits behind the false ones. In the playbook the close is automatic, and it does not know which dot was red.
+    <strong>Figure 2.</strong> The same fire, three prices. In Evaluate nothing is blocked. In the queue the real alert waits behind the false ones. In the playbook the close is automatic, and it does not know which dot was red.
   </figcaption>
 </figure>
 

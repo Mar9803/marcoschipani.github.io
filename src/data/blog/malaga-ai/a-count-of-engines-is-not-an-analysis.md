@@ -27,13 +27,34 @@ A **false positive** is a hand raised for a file that is fine. A **false negativ
 The affair is short, and it has a door at the end.
 
 <figure style="margin: 2rem auto; text-align: center;">
-  <img
-    src="/marcoschipani.github.io/malaga-ai-4-timeline.svg"
-    alt="A timeline with three stops. A vote by many engines. 24 April 2023, VirusTotal and Google, Code Insight, for scripts. Then a stop: a whole program does not fit."
-    style="width: 100%; max-width: 980px; height: auto; border-radius: 6px; display: block; margin: 0 auto 0.75rem auto;"
-  />
-  <figcaption style="font-style: italic; font-size: 0.9rem; opacity: 0.7; max-width: 980px; margin: 0 auto;">
-    <strong>Figure 1.</strong> First a vote. Then, on 24 April 2023, a written description of a script. The red stop is a whole program: it did not fit in the model yet.
+  <div class="series-timeline" role="img" aria-label="A timeline. A vote by many engines. On 24 April 2023, VirusTotal and Google, Code Insight for scripts. Then an open stop: a whole program does not fit.">
+    <ol>
+      <li>
+        <span class="series-node series-node-vote" aria-hidden="true">n</span>
+        <strong>The vote</strong>
+        <span>many engines</span>
+        <span>one fraction</span>
+      </li>
+      <li>
+        <span class="series-marks">
+          <img src="/marcoschipani.github.io/malaga-ai-mark-vt.png" alt="VirusTotal" />
+          <img src="/marcoschipani.github.io/malaga-ai-mark-google.png" alt="Google" />
+        </span>
+        <strong>24 Apr 2023</strong>
+        <span>Code Insight</span>
+        <span>scripts, not programs</span>
+      </li>
+      <li>
+        <span class="series-node series-node-open" aria-hidden="true"></span>
+        <strong>The door</strong>
+        <span>a whole program</span>
+        <span>does not fit</span>
+      </li>
+    </ol>
+    <p class="series-timeline-note">The badge is VirusTotal. The G is Google. The open circle is the next piece.</p>
+  </div>
+  <figcaption style="font-style: italic; font-size: 0.9rem; opacity: 0.7; max-width: 980px; margin: 0.75rem auto 0;">
+    <strong>Figure 1.</strong> First a vote. Then, on 24 April 2023, a written description of a script. The open circle is a whole program: it did not fit in the model yet.
   </figcaption>
 </figure>
 
@@ -46,6 +67,17 @@ The same post walks through three real files.
 One was flagged by three engines, with names that say "password stealer" and little else. Code Insight wrote what the script was up to.
 
 One was flagged by no engine. Code Insight described a script built to take credentials. A silent vote, and a paragraph that said the opposite.
+
+<figure style="margin: 2rem auto; text-align: center;">
+  <img
+    src="/marcoschipani.github.io/malaga-ai-4-zero-engines.png"
+    alt="VirusTotal detection page for important.ps1. The score is 0 out of 59. Code Insight says the script steals Gmail credentials."
+    style="width: 100%; max-width: 980px; height: auto; border-radius: 6px; display: block; margin: 0 auto 0.75rem auto;"
+  />
+  <figcaption style="font-style: italic; font-size: 0.9rem; opacity: 0.7; max-width: 980px; margin: 0 auto;">
+    <strong>Figure 2.</strong> No engine raised a hand. The paragraph still says the script takes credentials. Screenshot from VirusTotal, <a href="https://blog.virustotal.com/2023/04/introducing-virustotal-code-insight.html">Introducing VirusTotal Code Insight</a>, 24 April 2023.
+  </figcaption>
+</figure>
 
 One was flagged by nine engines as a trojan. Code Insight said it was a script that installs the Postman command line. Nine hands, a harmless installer.
 

@@ -1,24 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 340" role="img" aria-label="Timeline from Code Insight in 2023, to Gemini on three files in April 2024, to Mandiant unpacking binaries in August 2024.">
-  <rect width="100%" height="100%" fill="#fafaf9"/>
+  <rect width="100%" height="100%" fill="#f4ead2"/>
   <style>text{font-family:Georgia,"Times New Roman",serif}</style>
-  <line x1="70" y1="128" x2="910" y2="128" stroke="#d6d3d1" stroke-width="2"/>
-  <circle cx="140" cy="128" r="22" fill="#1a56db"/>
-  <text x="140" y="124" text-anchor="middle" font-size="9" fill="#fafaf9">VT</text>
-  <text x="140" y="136" text-anchor="middle" font-size="9" fill="#fafaf9">G</text>
-  <text x="140" y="178" text-anchor="middle" font-size="15" fill="#292524">Apr 2023</text>
-  <text x="140" y="200" text-anchor="middle" font-size="12" fill="#78716c">assistant</text>
-  <text x="140" y="218" text-anchor="middle" font-size="12" fill="#78716c">on scripts</text>
-  <circle cx="490" cy="128" r="22" fill="#1a56db"/>
-  <text x="490" y="124" text-anchor="middle" font-size="9" fill="#fafaf9">VT</text>
-  <text x="490" y="136" text-anchor="middle" font-size="9" fill="#fafaf9">G</text>
-  <text x="490" y="178" text-anchor="middle" font-size="15" fill="#292524">29 Apr 2024</text>
-  <text x="490" y="200" text-anchor="middle" font-size="12" fill="#78716c">one pass, three files</text>
-  <text x="490" y="218" text-anchor="middle" font-size="12" fill="#78716c">34s, 46s, 27s</text>
-  <circle cx="830" cy="128" r="22" fill="#9f1239"/>
-  <text x="830" y="133" text-anchor="middle" font-size="12" fill="#fafaf9">M</text>
-  <text x="830" y="178" text-anchor="middle" font-size="15" fill="#292524">Aug 2024</text>
-  <text x="830" y="200" text-anchor="middle" font-size="12" fill="#78716c">Mandiant unpacks</text>
-  <text x="830" y="218" text-anchor="middle" font-size="12" fill="#78716c">before the model</text>
-  <text x="490" y="278" text-anchor="middle" font-size="13" fill="#44403c">VT VirusTotal. G Google. M Mandiant.</text>
-  <text x="490" y="302" text-anchor="middle" font-size="13" fill="#78716c">The middle node is the solution. The red node is the wall in front of it.</text>
+  <defs>
+    <g id="vt">
+      <path d="M0,0 L8,-6 A12,12 0 0 0 0,-12 Z" fill="#18DAE3"/>
+      <circle r="12" fill="none" stroke="#090E2A" stroke-width="2"/>
+      <circle r="2.6" fill="#090E2A"/>
+      <path d="M0,-12 V-4 M0,4 V12 M-12,0 H-4 M4,0 H12" stroke="#090E2A" stroke-width="1.3"/>
+    </g>
+    <g id="google">
+      <text x="0" y="8" text-anchor="middle" font-size="28" fill="#090E2A">G</text>
+    </g>
+    <g id="mandiant">
+      <path fill="#090E2A" d="M0,-16 C5,-9 4,-4 2,0 C7,-2 10,4 6,10 C3,15 1,16 0,16 C-1,16 -3,15 -6,10 C-10,4 -7,-2 -2,0 C-4,-4 -5,-9 0,-16 Z"/>
+      <path fill="#18DAE3" d="M0,-8 C2,-3 2,3 0,8 C-2,3 -2,-3 0,-8 Z"/>
+    </g>
+  </defs>
+  <line x1="70" y1="128" x2="910" y2="128" stroke="#18DAE3" stroke-width="3.4" stroke-linecap="round"/>
+  <g transform="translate(140,128)">
+    <rect x="-46" y="-18" width="92" height="36" fill="#f4ead2"/>
+    <use href="#vt" transform="translate(-22,0)"/>
+    <use href="#google" transform="translate(24,0)"/>
+  </g>
+  <text x="140" y="178" text-anchor="middle" font-size="15" fill="#090E2A">Apr 2023</text>
+  <text x="140" y="200" text-anchor="middle" font-size="12" fill="#3d4a55">assistant</text>
+  <text x="140" y="218" text-anchor="middle" font-size="12" fill="#3d4a55">on scripts</text>
+  <g transform="translate(490,128)">
+    <rect x="-46" y="-18" width="92" height="36" fill="#f4ead2"/>
+    <use href="#vt" transform="translate(-22,0)"/>
+    <use href="#google" transform="translate(24,0)"/>
+  </g>
+  <text x="490" y="178" text-anchor="middle" font-size="15" fill="#090E2A">29 Apr 2024</text>
+  <text x="490" y="200" text-anchor="middle" font-size="12" fill="#3d4a55">one pass, three files</text>
+  <text x="490" y="218" text-anchor="middle" font-size="12" fill="#3d4a55">34s, 46s, 27s</text>
+  <g transform="translate(830,128)">
+    <rect x="-18" y="-20" width="36" height="40" fill="#f4ead2"/>
+    <use href="#mandiant"/>
+  </g>
+  <text x="830" y="178" text-anchor="middle" font-size="15" fill="#090E2A">Aug 2024</text>
+  <text x="830" y="200" text-anchor="middle" font-size="12" fill="#3d4a55">Mandiant unpacks</text>
+  <text x="830" y="218" text-anchor="middle" font-size="12" fill="#3d4a55">before the model</text>
+  <text x="490" y="278" text-anchor="middle" font-size="13" fill="#090E2A">The target is VirusTotal. The G is Google. The flame is Mandiant.</text>
+  <text x="490" y="302" text-anchor="middle" font-size="13" fill="#3d4a55">The middle stop is the solution. The last stop is the wall in front of it.</text>
 </svg>
