@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" role="img" aria-label="Timeline. Engines vote on a file. On 24 April 2023 VirusTotal and Google ship Code Insight for scripts. A whole program still does not fit.">
+  <rect width="100%" height="100%" fill="#fafaf9"/>
+  <style>text{font-family:Georgia,"Times New Roman",serif}</style>
+  <line x1="80" y1="118" x2="900" y2="118" stroke="#d6d3d1" stroke-width="2"/>
+  <circle cx="150" cy="118" r="16" fill="#44403c"/>
+  <text x="150" y="123" text-anchor="middle" font-size="11" fill="#fafaf9">n</text>
+  <text x="150" y="168" text-anchor="middle" font-size="15" fill="#292524">The vote</text>
+  <text x="150" y="190" text-anchor="middle" font-size="12" fill="#78716c">many engines</text>
+  <text x="150" y="208" text-anchor="middle" font-size="12" fill="#78716c">one fraction</text>
+  <circle cx="490" cy="118" r="22" fill="#1a56db"/>
+  <text x="490" y="114" text-anchor="middle" font-size="9" fill="#fafaf9">VT</text>
+  <text x="490" y="126" text-anchor="middle" font-size="9" fill="#fafaf9">G</text>
+  <text x="490" y="168" text-anchor="middle" font-size="15" fill="#292524">24 Apr 2023</text>
+  <text x="490" y="190" text-anchor="middle" font-size="12" fill="#78716c">Code Insight</text>
+  <text x="490" y="208" text-anchor="middle" font-size="12" fill="#78716c">scripts, not programs</text>
+  <circle cx="820" cy="118" r="16" fill="#9f1239"/>
+  <text x="820" y="168" text-anchor="middle" font-size="15" fill="#292524">The door</text>
+  <text x="820" y="190" text-anchor="middle" font-size="12" fill="#78716c">a whole program</text>
+  <text x="820" y="208" text-anchor="middle" font-size="12" fill="#78716c">does not fit</text>
+  <text x="490" y="268" text-anchor="middle" font-size="13" fill="#44403c">VT is VirusTotal. G is Google. The red stop is the next piece.</text>
+</svg>

@@ -2,7 +2,7 @@
 author: Marco Schipani
 pubDatetime: 2026-12-16T21:00:00Z
 title: "Why Rules and Demos Break When Reality Changes"
-description: "Five failures in five minutes is a correct query. It is also a bet that yesterday's line still separates an attack from a password reset."
+description: "Life on a SOC shift: a threshold, a person who has to decide, and why the rule and the demo break when the day moves."
 featured: false
 draft: false
 series: malaga-ai
@@ -11,6 +11,10 @@ tags:
   - detection
   - malaga-ai
 ---
+
+A shift in a SOC is a person, a screen, and a threshold. An alert fires. Someone decides what it is worth. The rule was written for a day that has already moved, and the demo that blessed it was scored on a quieter file. This piece is that job. The focus stays on one question: why the rule and the demo break.
+
+<div class="series-wave" aria-hidden="true"><svg viewBox="0 0 116 12" fill="none"><path d="M1 7C9 7 13 2 21 2s12 8 20 8 12-8 20-8 12 8 20 8 12-8 20-8 8 5 14 5" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg></div>
 
 Five failed sign-ins in five minutes. The query is short.
 
@@ -60,6 +64,8 @@ The same line. A different behavior. Four passwords on one account, then the nex
 A demo misses this when the test file is last month's brute force, the loud kind. The demo still has its old score. The behavior it was scored on has left.
 
 A port scan breaks the same way when the frozen number is "how many ports". A beacon breaks when the frozen number is "how often". Different signals. The bet is the same: the number you wrote down still means what it meant.
+
+<div class="series-wave" aria-hidden="true"><svg viewBox="0 0 116 12" fill="none"><path d="M1 7C9 7 13 2 21 2s12 8 20 8 12-8 20-8 12 8 20 8 12-8 20-8 8 5 14 5" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg></div>
 
 ### One level up
 

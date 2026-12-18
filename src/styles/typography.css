@@ -43,6 +43,20 @@
       @apply border-border;
     }
 
+    .series-wave {
+      @apply my-8;
+      line-height: 0;
+    }
+
+    .series-wave svg {
+      display: block;
+      width: 7.25rem;
+      height: auto;
+      max-width: none;
+      color: var(--accent);
+      opacity: 0.55;
+    }
+
     img {
       @apply mx-auto border border-border;
     }

@@ -2,7 +2,7 @@
 author: Marco Schipani
 pubDatetime: 2026-12-16T22:30:00Z
 title: "Where a Detection System Loses Its Balance"
-description: "A rule that fires is not yet a defense. Uber's 2017 fraud engine shows three places the balance breaks: the rule ages, the queue fills, and a playbook multiplies the fire."
+description: "A threshold is not an object on a shelf. It lives in a system that deteriorates, runs in real time, and is worth only as much as its design."
 featured: false
 draft: false
 series: malaga-ai
@@ -11,6 +11,14 @@ tags:
   - detection
   - malaga-ai
 ---
+
+At school, an expression is a string of operations. Two x plus one. You simplify it, you move a term, and it can feel like a game with no object. Later the same expression becomes a function. It acquires a domain, a graph, a life. The algebra was never useless. It was waiting for a system to live inside.
+
+The five-failure line from the last piece is that expression. A threshold, a precision, a count of alerts: none of them is an object you can leave on a shelf. They live inside a system. Live in both senses. Living, because it deteriorates and someone has to maintain it. Live, because the decision is made while the traffic is still arriving.
+
+Design is what separates the two endings. These systems are data-centric. The data moves, the base rate moves, the attacker moves. A design that expects the movement can stay precise for a long time. A pile of rules, models, and playbooks with no design for the movement is only a pile of software. Done well, the same pile is a living system. Done carelessly, it only looks like one.
+
+<div class="series-wave" aria-hidden="true"><svg viewBox="0 0 116 12" fill="none"><path d="M1 7C9 7 13 2 21 2s12 8 20 8 12-8 20-8 12 8 20 8 12-8 20-8 8 5 14 5" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg></div>
 
 A rule that fires is not yet a defense. Someone still has to decide what the fire is worth, and how fast.
 
@@ -52,6 +60,8 @@ The third price is automation. I write SOAR playbooks for the SOC: pipelines tha
 That is useful on a rule that is still in its first weeks. It is a different machine once the rule has started to age. Evaluate would have logged the fire. The queue would have left the red dot for a person. The playbook closes it. A false positive no longer waits. It leaves the shift, and nobody opens it again. If the red one is in that batch, it leaves too.
 
 I am not describing a model-training pipeline. I have not put one in production. I am describing the automation in front of a rule I can change the same day, pointed at a rule that may already be wrong.
+
+<div class="series-wave" aria-hidden="true"><svg viewBox="0 0 116 12" fill="none"><path d="M1 7C9 7 13 2 21 2s12 8 20 8 12-8 20-8 12 8 20 8 12-8 20-8 8 5 14 5" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg></div>
 
 ### What the balance keeps moving
 

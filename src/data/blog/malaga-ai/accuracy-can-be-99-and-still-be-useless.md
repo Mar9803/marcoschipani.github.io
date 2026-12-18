@@ -2,7 +2,7 @@
 author: Marco Schipani
 pubDatetime: 2026-12-16T22:30:00Z
 title: "Accuracy Can Be 99 Percent and Still Be Useless"
-description: "A silent system can score 99 percent and miss the only fraud. SentinelGraph is the lab where a rule stands in front of that number, and a model comes after."
+description: "A use case of a live system: my own fraud lab. A silent scorer can hit 99 percent and still miss the only payment that mattered."
 featured: false
 draft: false
 series: malaga-ai
@@ -12,7 +12,7 @@ tags:
   - malaga-ai
 ---
 
-The last two pieces stayed in a SOC. A detection rule, a queue, a playbook. This one leaves that room. The case is fraud on bank transactions: a payment that should not have cleared. The score that lies has the same shape. The system I can put on the table is a lab built for that case.
+The last piece said a threshold only means something inside a live system. This piece is a use case of that claim, and the system is mine. SentinelGraph is a personal lab, not a bank and not a SOC. The case it runs is fraud on bank transactions: a payment that should not have cleared. I use it to show what a live system looks like when you build one yourself, walls and all. The score that lies has the same shape as the five-failure line.
 
 Call every transaction legitimate. If one payment in a hundred is fraud, you are right 99 times. You missed the only one that mattered.
 
@@ -29,9 +29,11 @@ Call every transaction legitimate. If one payment in a hundred is fraud, you are
 
 That percentage is a standing ovation for a quiet ledger. Fraud on a payment stream is rare. "Legitimate" is the honest label on almost every transfer, so a system that never speaks collects correct answers. The rarer the fraud, the kinder the score. At one fraud in a hundred the silence looks excellent. At one in a thousand it looks better. The defense got thinner.
 
+<div class="series-wave" aria-hidden="true"><svg viewBox="0 0 116 12" fill="none"><path d="M1 7C9 7 13 2 21 2s12 8 20 8 12-8 20-8 12 8 20 8 12-8 20-8 8 5 14 5" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg></div>
+
 I know the room. On the other side of the glass, in a SOC, the rules are static and the day is not. You tune a condition, you watch the queue, you decide what a playbook may close and what a person still has to read. It moves at a human pace, and it is already a real-time system. It also decays. A rule that was right in its first week collects false positives a few weeks later, and someone restores it by hand. The same decay has another name, later, when a model is involved. The agents change. The loop does not.
 
-SentinelGraph is the lab I built from that side of the glass. A fraud demo: three walls, three brains. The dashboard can say fraud or safe, and it tries to say why. It does not sit on a live payment stream.
+I built it from that side of the glass. Three walls, three brains. The dashboard can say fraud or safe, and it tries to say why. It does not sit on a live payment stream.
 
 <figure style="margin: 2rem auto; text-align: center;">
   <img
@@ -67,6 +69,8 @@ XGBoost reads tabular features and learns fraud that someone has already marked:
 The autoencoder does not look up a fraud it has been shown. That is the point of the wall. XGBoost needs a past. This brain is for the payment nobody has labeled yet. It learns the shape of the transactions it was given as normal, compresses them, and scores how badly a new one reconstructs. High error means: this does not sit in the geometry I was shown.
 
 That error is a line, the same kind of line as five failed sign-ins. You choose the point. When normal traffic moves, yesterday's strange becomes today's ordinary, or the reverse. A new fraud can stand above the line. So can a legitimate habit the lab never saw. The third brain is that bet, made visible.
+
+<div class="series-wave" aria-hidden="true"><svg viewBox="0 0 116 12" fill="none"><path d="M1 7C9 7 13 2 21 2s12 8 20 8 12-8 20-8 12 8 20 8 12-8 20-8 8 5 14 5" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg></div>
 
 ### The small box
 

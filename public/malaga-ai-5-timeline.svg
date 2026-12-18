@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 340" role="img" aria-label="Timeline from Code Insight in 2023, to Gemini on three files in April 2024, to Mandiant unpacking binaries in August 2024.">
+  <rect width="100%" height="100%" fill="#fafaf9"/>
+  <style>text{font-family:Georgia,"Times New Roman",serif}</style>
+  <line x1="70" y1="128" x2="910" y2="128" stroke="#d6d3d1" stroke-width="2"/>
+  <circle cx="140" cy="128" r="22" fill="#1a56db"/>
+  <text x="140" y="124" text-anchor="middle" font-size="9" fill="#fafaf9">VT</text>
+  <text x="140" y="136" text-anchor="middle" font-size="9" fill="#fafaf9">G</text>
+  <text x="140" y="178" text-anchor="middle" font-size="15" fill="#292524">Apr 2023</text>
+  <text x="140" y="200" text-anchor="middle" font-size="12" fill="#78716c">assistant</text>
+  <text x="140" y="218" text-anchor="middle" font-size="12" fill="#78716c">on scripts</text>
+  <circle cx="490" cy="128" r="22" fill="#1a56db"/>
+  <text x="490" y="124" text-anchor="middle" font-size="9" fill="#fafaf9">VT</text>
+  <text x="490" y="136" text-anchor="middle" font-size="9" fill="#fafaf9">G</text>
+  <text x="490" y="178" text-anchor="middle" font-size="15" fill="#292524">29 Apr 2024</text>
+  <text x="490" y="200" text-anchor="middle" font-size="12" fill="#78716c">one pass, three files</text>
+  <text x="490" y="218" text-anchor="middle" font-size="12" fill="#78716c">34s, 46s, 27s</text>
+  <circle cx="830" cy="128" r="22" fill="#9f1239"/>
+  <text x="830" y="133" text-anchor="middle" font-size="12" fill="#fafaf9">M</text>
+  <text x="830" y="178" text-anchor="middle" font-size="15" fill="#292524">Aug 2024</text>
+  <text x="830" y="200" text-anchor="middle" font-size="12" fill="#78716c">Mandiant unpacks</text>
+  <text x="830" y="218" text-anchor="middle" font-size="12" fill="#78716c">before the model</text>
+  <text x="490" y="278" text-anchor="middle" font-size="13" fill="#44403c">VT VirusTotal. G Google. M Mandiant.</text>
+  <text x="490" y="302" text-anchor="middle" font-size="13" fill="#78716c">The middle node is the solution. The red node is the wall in front of it.</text>
+</svg>
