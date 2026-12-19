@@ -201,6 +201,22 @@ try {
       if (!boot) return;
       if (document.querySelector("#transaction-feed .sentinel-feed-row")) dismiss(boot, true);
     });
+
+    document.body.addEventListener("htmx:responseError", function (evt) {
+      var elt = evt.detail && evt.detail.elt;
+      var path = "";
+      if (elt && elt.getAttribute) path = elt.getAttribute("hx-post") || elt.getAttribute("hx-get") || "";
+      var text = "The lab request failed. The server did not return a transaction.";
+      if (path.indexOf("/scenario/") !== -1) {
+        var stage = document.getElementById("scenario-stage");
+        if (stage) stage.innerHTML = '<p class="sentinel-sentence">' + text + "</p>";
+      }
+      if (path.indexOf("/stream/") !== -1) {
+        var feed = document.getElementById("transaction-feed");
+        if (feed) feed.innerHTML = '<p class="sentinel-feed-row text-sm text-red-300">' + text + "</p>";
+        dismiss(document.getElementById("stream-boot-loading"), false);
+      }
+    });
   }
 
   function setupSentinelDashboard() {
